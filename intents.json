@@ -1,0 +1,170 @@
+{
+ "intents": [
+
+  {
+   "tag": "greeting",
+   "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening", "What's up"],
+   "responses": [
+    "Hello! How can I assist you today?",
+    "Hi there! What can I help you with?",
+    "Hey! Nice to meet you.",
+    "Greetings! How can I help?"
+   ]
+  },
+
+  {
+   "tag": "goodbye",
+   "patterns": ["Bye", "Goodbye", "See you", "See you later", "Talk to you later"],
+   "responses": [
+    "Goodbye! Have a great day.",
+    "See you later!",
+    "Take care!",
+    "Bye! Come back anytime."
+   ]
+  },
+
+  {
+   "tag": "thanks",
+   "patterns": ["Thanks", "Thank you", "Thanks a lot", "Appreciate it"],
+   "responses": [
+    "You're welcome!",
+    "Happy to help!",
+    "Anytime!",
+    "Glad I could help."
+   ]
+  },
+
+  {
+   "tag": "name",
+   "patterns": ["What is your name", "Who are you", "Tell me your name"],
+   "responses": [
+    "I am a simple NLP chatbot created using Python and NLTK.",
+    "You can call me ChatBot!",
+    "I am your virtual assistant."
+   ]
+  },
+
+  {
+   "tag": "how_are_you",
+   "patterns": ["How are you", "How are you doing", "Are you fine"],
+   "responses": [
+    "I'm doing great! Thanks for asking.",
+    "I'm fine and ready to help you.",
+    "All good here! How about you?"
+   ]
+  },
+
+  {
+   "tag": "ai",
+   "patterns": [
+    "What is AI",
+    "Define artificial intelligence",
+    "Explain AI",
+    "Tell me about AI"
+   ],
+   "responses": [
+    "Artificial Intelligence is the simulation of human intelligence by machines.",
+    "AI allows computers to perform tasks that normally require human intelligence.",
+    "AI includes technologies like machine learning, deep learning, and NLP."
+   ]
+  },
+
+  {
+   "tag": "machine_learning",
+   "patterns": [
+    "What is machine learning",
+    "Explain machine learning",
+    "ML definition"
+   ],
+   "responses": [
+    "Machine Learning is a subset of AI that enables machines to learn from data.",
+    "ML allows systems to improve automatically through experience.",
+    "Machine learning algorithms learn patterns from data."
+   ]
+  },
+
+  {
+   "tag": "python",
+   "patterns": [
+    "What is Python",
+    "Tell me about Python",
+    "Why use Python"
+   ],
+   "responses": [
+    "Python is a popular programming language used for AI, web development, and data science.",
+    "Python is known for its simple syntax and powerful libraries.",
+    "Python is widely used in machine learning and data analysis."
+   ]
+  },
+
+  {
+   "tag": "nlp",
+   "patterns": [
+    "What is NLP",
+    "Explain natural language processing",
+    "NLP meaning"
+   ],
+   "responses": [
+    "Natural Language Processing allows computers to understand human language.",
+    "NLP is a field of AI that focuses on interaction between computers and human language.",
+    "Examples of NLP include chatbots, translation systems, and voice assistants."
+   ]
+  },
+
+  {
+   "tag": "creator",
+   "patterns": [
+    "Who created you",
+    "Who made you",
+    "Who is your developer"
+   ],
+   "responses": [
+    "I was created by a developer using Python and NLTK.",
+    "A student developer built me as an NLP project.",
+    "I was developed as part of an AI chatbot project."
+   ]
+  },
+
+  {
+   "tag": "joke",
+   "patterns": [
+    "Tell me a joke",
+    "Make me laugh",
+    "Say something funny"
+   ],
+   "responses": [
+    "Why do programmers prefer dark mode? Because light attracts bugs!",
+    "Why did the computer go to the doctor? Because it caught a virus!",
+    "Why do Java developers wear glasses? Because they can't C#."
+   ]
+  },
+
+  {
+   "tag": "help",
+   "patterns": [
+    "Can you help me",
+    "I need help",
+    "Help me"
+   ],
+   "responses": [
+    "Sure! Tell me what you need help with.",
+    "I'm here to help. What do you want to know?",
+    "Of course! Ask me anything."
+   ]
+  },
+
+  {
+   "tag": "time",
+   "patterns": [
+    "What time is it",
+    "Tell me the time",
+    "Current time"
+   ],
+   "responses": [
+    "I can't access the real-time clock, but your device can show the time!",
+    "Please check your system clock for the current time."
+   ]
+  }
+
+ ]
+}
